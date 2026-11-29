@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:57:50.583959+00:00",
+  "updated_at": "2026-11-29T02:07:54.165682+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -32,10 +32,6 @@
     {
       "id": "48b93f67-dbb7-4347-b26f-c46ab839c1c2",
       "text": "dbx-de-assoc-training-content"
-    },
-    {
-      "id": "6ddaf574-b27f-43cc-b9bf-628a91071fb0",
-      "text": "dbx-de-prof-training-content"
     },
     {
       "id": "0ad7b9ac-8b10-44a2-a048-401c7b51090b",
@@ -865,12 +861,6 @@
       {
         "id": "c1c8a56f-9221-4908-925a-2263f3ec956b",
         "display_name": "Ayushi Gupta"
-      }
-    ],
-    "6ddaf574-b27f-43cc-b9bf-628a91071fb0": [
-      {
-        "id": "23bfe6db-6089-4c37-a7da-3a88ac86c4e5",
-        "display_name": "Akash NA"
       }
     ],
     "0ad7b9ac-8b10-44a2-a048-401c7b51090b": [
