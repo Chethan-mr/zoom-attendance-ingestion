@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:32:05.740275+00:00",
+  "updated_at": "2026-12-02T16:11:39.466305+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -8,6 +8,10 @@
     {
       "id": "25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9",
       "text": "alchemy-advanced-gcp-pune-2026"
+    },
+    {
+      "id": "13b6eab2-1bc2-40c9-ac11-d9801cce26d2",
+      "text": "Assessment batch# 1"
     },
     {
       "id": "f9bf7676-07af-4c2a-bf0e-6b4addefbe35",
@@ -28,10 +32,6 @@
     {
       "id": "4e948e61-4dd8-42a3-ac95-9e3ef5fc916d",
       "text": "databricks-gen ai-aug-2026"
-    },
-    {
-      "id": "48b93f67-dbb7-4347-b26f-c46ab839c1c2",
-      "text": "dbx-de-assoc-training-content"
     },
     {
       "id": "0ad7b9ac-8b10-44a2-a048-401c7b51090b",
@@ -293,6 +293,12 @@
       {
         "id": "fbb813af-bd89-4f86-9a4b-c7c62f3dc1e7",
         "display_name": "Utkarsh Bharat"
+      }
+    ],
+    "13b6eab2-1bc2-40c9-ac11-d9801cce26d2": [
+      {
+        "id": "8b8ae238-2b56-4814-a83c-365f65e2f45d",
+        "display_name": "Riyanka Nath"
       }
     ],
     "f9bf7676-07af-4c2a-bf0e-6b4addefbe35": [
@@ -843,16 +849,6 @@
       {
         "id": "8a63190b-fd5f-41cc-ba65-4b85b36d9cb5",
         "display_name": "Vishwa Dharshenee"
-      }
-    ],
-    "48b93f67-dbb7-4347-b26f-c46ab839c1c2": [
-      {
-        "id": "5a536f2e-0f4c-476f-8221-8b4be0243738",
-        "display_name": "Abhilipsha Chatterjee"
-      },
-      {
-        "id": "c1c8a56f-9221-4908-925a-2263f3ec956b",
-        "display_name": "Ayushi Gupta"
       }
     ],
     "0ad7b9ac-8b10-44a2-a048-401c7b51090b": [
