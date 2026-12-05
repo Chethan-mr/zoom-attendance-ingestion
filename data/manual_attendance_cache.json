@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:08:56.944728+00:00",
+  "updated_at": "2026-12-05T01:51:22.577649+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -72,10 +72,6 @@
     {
       "id": "02950b56-823c-4e2e-9c07-8eeb98c20c42",
       "text": "snowpro-de-advanced-sep-2026"
-    },
-    {
-      "id": "17b73daf-5659-4db7-8a3a-7ce11f35a6d2",
-      "text": "test "
     },
     {
       "id": "dc0e88bf-2ca9-4453-9260-fc9763449abb",
@@ -1701,12 +1697,6 @@
       {
         "id": "39051dba-4e11-4fb3-8090-f4af3e75572e",
         "display_name": "YADALA VINOD KUMAR"
-      }
-    ],
-    "17b73daf-5659-4db7-8a3a-7ce11f35a6d2": [
-      {
-        "id": "57737a5c-66cf-4de9-b610-1d8f7cbc809c",
-        "display_name": "Taha Lakhat"
       }
     ],
     "dc0e88bf-2ca9-4453-9260-fc9763449abb": [
