@@ -1,13 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:50:07.650517+00:00",
+  "updated_at": "2026-12-10T04:12:14.882468+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
       "text": "alchemy-advanced-dbx-hyderabad-2026"
-    },
-    {
-      "id": "25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9",
-      "text": "alchemy-advanced-gcp-pune-2026"
     },
     {
       "id": "13b6eab2-1bc2-40c9-ac11-d9801cce26d2",
@@ -28,6 +24,10 @@
     {
       "id": "48e0bc34-5e78-4bab-ba86-2d06d8863d80",
       "text": "Feature demo"
+    },
+    {
+      "id": "43f37f27-e042-4f4c-b058-e0a29628c50e",
+      "text": "imagineers-ds-onboarding-dec-b2-26"
     },
     {
       "id": "0ad7b9ac-8b10-44a2-a048-401c7b51090b",
@@ -171,128 +171,6 @@
       {
         "id": "2a752e47-23ba-42cb-a2c8-4d74be3f0eb0",
         "display_name": "Udhav Vinaik"
-      }
-    ],
-    "25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9": [
-      {
-        "id": "ae3ac300-2457-4e1c-a35a-61305d641e70",
-        "display_name": "Abhishek Sharma"
-      },
-      {
-        "id": "7a17e66a-bdc8-4c05-9914-f9539f101012",
-        "display_name": "Abhishek Yadav"
-      },
-      {
-        "id": "039dd3f5-ed21-4e79-91cc-a51078dc8b2a",
-        "display_name": "Aditya Anand"
-      },
-      {
-        "id": "a4834a6c-7d22-448d-bc65-80187a42efd2",
-        "display_name": "Akash Baghel"
-      },
-      {
-        "id": "2525f3f7-feac-4f83-b02d-3fae020c08ed",
-        "display_name": "Anand Amar"
-      },
-      {
-        "id": "dc73e063-2086-4438-97d4-eea281826fa8",
-        "display_name": "Apoorv Jadhav"
-      },
-      {
-        "id": "09b1c4bb-ca75-4d4b-8ee1-aefeab93b8d3",
-        "display_name": "Aryan Gupta"
-      },
-      {
-        "id": "b65cc143-a68c-4205-9f5c-705084e82b4c",
-        "display_name": "Ayush Dutta"
-      },
-      {
-        "id": "05ef4898-f50e-4380-a712-ab4877a7494b",
-        "display_name": "Bhavya Sachan"
-      },
-      {
-        "id": "5c3fb1b9-53d7-4af0-88ae-79d670aff7eb",
-        "display_name": "Gerry Monga"
-      },
-      {
-        "id": "cd30e88e-587d-42b5-9833-9b7225d8c905",
-        "display_name": "Hardik Sahu"
-      },
-      {
-        "id": "6db29b36-6773-4d0c-8a5e-d966cd6395ed",
-        "display_name": "Mansi Patil"
-      },
-      {
-        "id": "ea025636-1834-4db5-8ab9-cbf2b13ce815",
-        "display_name": "Mohit Sen"
-      },
-      {
-        "id": "28e8e827-52f9-4399-938d-3a5ab318c1b9",
-        "display_name": "Nayan Singhania"
-      },
-      {
-        "id": "4d1f4992-f6a4-42f9-9562-10933acc1a14",
-        "display_name": "Nehil Sahu"
-      },
-      {
-        "id": "67b7f50f-f867-48e3-9294-64401d2e56c9",
-        "display_name": "OOM PRAKASH"
-      },
-      {
-        "id": "7a924ae4-1c51-4833-b9a9-50df39edd5e7",
-        "display_name": "Parth Kushwaha"
-      },
-      {
-        "id": "1eea3e07-5a7f-4a35-82b9-c04904675f62",
-        "display_name": "Prabhpreet Kaur"
-      },
-      {
-        "id": "ea731eef-ddb8-44ce-ac66-c087da48dadf",
-        "display_name": "Ritesh Patel"
-      },
-      {
-        "id": "034dd8af-c159-49e4-8a76-0f47b0ea1b12",
-        "display_name": "Ruchir Ankesh"
-      },
-      {
-        "id": "c215dfa5-58bb-4037-85c8-330ed873d574",
-        "display_name": "Samar Soni"
-      },
-      {
-        "id": "504a1864-88df-487f-b776-e0afbb5d7d44",
-        "display_name": "Shivam NA"
-      },
-      {
-        "id": "74eff61a-e232-4371-9895-f71bde7eaa3b",
-        "display_name": "Shivansh Satpute"
-      },
-      {
-        "id": "21e4e800-c4a4-4e11-971c-c1fbe91bfeb7",
-        "display_name": "Soumen Sen"
-      },
-      {
-        "id": "5fd174b5-298a-4d44-a793-cd39ae2417e6",
-        "display_name": "Soumya Senapati"
-      },
-      {
-        "id": "4d067bff-eb59-4ecb-9ed6-fa20ed3bed2a",
-        "display_name": "SRIJAN CHOWDHURY"
-      },
-      {
-        "id": "3dbb883a-3568-4412-a49e-a9c26f2a1ec1",
-        "display_name": "SURAJ KUMAR"
-      },
-      {
-        "id": "c9ae1e70-a46b-45db-9768-33409acb295a",
-        "display_name": "Tushar Nirmal"
-      },
-      {
-        "id": "1baf89ba-f218-45d3-9a96-a81a5cc7b2b8",
-        "display_name": "Twinkle Patre"
-      },
-      {
-        "id": "fbb813af-bd89-4f86-9a4b-c7c62f3dc1e7",
-        "display_name": "Utkarsh Bharat"
       }
     ],
     "13b6eab2-1bc2-40c9-ac11-d9801cce26d2": [
@@ -627,6 +505,124 @@
       {
         "id": "8b8ae238-2b56-4814-a83c-365f65e2f45d",
         "display_name": "Riyanka Nath"
+      }
+    ],
+    "43f37f27-e042-4f4c-b058-e0a29628c50e": [
+      {
+        "id": "c9950d4b-cfbd-4b11-81c0-4ef723338946",
+        "display_name": "Aniket NA"
+      },
+      {
+        "id": "85846f60-cddb-4fa9-86d7-3a9c857cfc8e",
+        "display_name": "Anjali Challa"
+      },
+      {
+        "id": "43eea393-4e57-40d9-acbc-3ebe47ba00a2",
+        "display_name": "Ankitha T"
+      },
+      {
+        "id": "a1c82958-2817-45f7-8252-e525e3e8f94b",
+        "display_name": "Anmol Mishra"
+      },
+      {
+        "id": "aef8545a-3878-4ac8-b649-8caa0293a4e2",
+        "display_name": "Anushka Trivedi"
+      },
+      {
+        "id": "30fd6c97-6478-4a3a-9f90-c5243f02807e",
+        "display_name": "Anushrey Shubham"
+      },
+      {
+        "id": "8233a914-0123-432f-a714-fb23df5cd010",
+        "display_name": "Arpita Priya"
+      },
+      {
+        "id": "c8cd880e-99cc-4d84-826d-b339848c2227",
+        "display_name": "Aryan Shenoy"
+      },
+      {
+        "id": "1db40a03-f643-401a-b18a-85a53997543f",
+        "display_name": "Ashutosh Anand"
+      },
+      {
+        "id": "2a4c49f0-f6fb-4a45-bf7e-dcdcfc2c6ef0",
+        "display_name": "Bharathi S"
+      },
+      {
+        "id": "3e60d744-435b-4bf0-9ec2-f53019571af8",
+        "display_name": "Dia Sharma"
+      },
+      {
+        "id": "7be411ff-9ae9-457d-a06c-c03863d09578",
+        "display_name": "Harish G S"
+      },
+      {
+        "id": "d5e9911f-00a5-4203-835d-3f4f62960502",
+        "display_name": "Heenal Shah"
+      },
+      {
+        "id": "ec9fbaab-97e3-4df0-9ca3-5b9d13892883",
+        "display_name": "Isha Gala"
+      },
+      {
+        "id": "c81f9948-23be-4159-a957-4539e0451b02",
+        "display_name": "Jaswathi Lalitha"
+      },
+      {
+        "id": "73928174-fec7-4f98-9e36-a907605733f1",
+        "display_name": "Malavika S"
+      },
+      {
+        "id": "3830b2e6-fbb0-4f52-8017-c6ffaecb6a5a",
+        "display_name": "Miloni Halkati"
+      },
+      {
+        "id": "a17d8b31-252a-4390-a21f-a29b462ad9ed",
+        "display_name": "Mishel Singh"
+      },
+      {
+        "id": "a90d82e6-0f2e-40ed-b09b-080645fa23da",
+        "display_name": "Paladugu Ravali"
+      },
+      {
+        "id": "45f27888-77dd-4c1e-9183-cb5809330b27",
+        "display_name": "Pracheta Das"
+      },
+      {
+        "id": "5be91794-c083-4e39-a83e-2aa756be7e5c",
+        "display_name": "Pradeepraj D"
+      },
+      {
+        "id": "e1afe195-2bc2-4f98-bc49-ed5f6a4f71a5",
+        "display_name": "Sagar Kumar"
+      },
+      {
+        "id": "805ae025-7864-4c3f-89dc-d2d823f992b1",
+        "display_name": "Shorya Kumar"
+      },
+      {
+        "id": "1f6fc370-e7bf-42f6-a474-58c03c801e04",
+        "display_name": "Shriya N R"
+      },
+      {
+        "id": "ec035064-bc53-494c-8d92-2b0efa53a1fb",
+        "display_name": "Siri Vennela"
+      },
+      {
+        "id": "779e7741-91e1-4573-a405-72b572573c4a",
+        "display_name": "Sudeep V B"
+      },
+      {
+        "id": "c6a6bf8c-024e-4989-8b33-c90e36efe439",
+        "display_name": "Sumith Meena"
+      },
+      {
+        "id": "2cadb98f-a362-4bdf-a995-b366918ff02d",
+        "display_name": "Swarnali Sarkar"
+      },
+      {
+        "id": "ddec90a6-c224-46dd-89f2-a9161c520a28",
+        "display_name": "Zoya Ghoshal"
       }
     ],
     "0ad7b9ac-8b10-44a2-a048-401c7b51090b": [
