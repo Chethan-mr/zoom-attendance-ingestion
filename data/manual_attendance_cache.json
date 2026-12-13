@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:49:49.584187+00:00",
+  "updated_at": "2026-12-13T08:37:40.407315+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -720,10 +720,6 @@
       }
     ],
     "ab7faa17-99fd-4a61-9fa2-caee4b8b321d": [
-      {
-        "id": "98f6f6ef-6717-42e3-8cbe-9132767cbdfb",
-        "display_name": "Priyanshu Pandey"
-      },
       {
         "id": "bd5a3caf-4672-4b1f-ba5a-5b73951f2758",
         "display_name": "Thrisha user"
