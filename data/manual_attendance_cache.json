@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-12-17T05:57:52.879820+00:00",
+  "updated_at": "2026-12-17T13:13:20.681897+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
       "text": "alchemy-advanced-dbx-hyderabad-2026"
+    },
+    {
+      "id": "a3afaa35-6e8f-423c-b9ee-639b280b9d4d",
+      "text": "alchemy-advanced-dbx-kolkata-2026"
     },
     {
       "id": "13b6eab2-1bc2-40c9-ac11-d9801cce26d2",
@@ -171,6 +175,76 @@
       {
         "id": "2a752e47-23ba-42cb-a2c8-4d74be3f0eb0",
         "display_name": "Udhav Vinaik"
+      }
+    ],
+    "a3afaa35-6e8f-423c-b9ee-639b280b9d4d": [
+      {
+        "id": "24d45dd4-8c91-43b9-be29-7ca087401efc",
+        "display_name": "Aayush Yadav"
+      },
+      {
+        "id": "e18b8679-de51-4527-81cd-aa3b0dc5fc4d",
+        "display_name": "Abhijeet Dadhich"
+      },
+      {
+        "id": "fdc50704-b0df-4a8a-b581-976f61d19a3c",
+        "display_name": "Arjun Chouhan"
+      },
+      {
+        "id": "164329d1-02d9-478d-9fbb-fc20ac192c09",
+        "display_name": "Ayush Agrawal"
+      },
+      {
+        "id": "bfe49950-a366-4b4b-a54f-f2a755242118",
+        "display_name": "Bhavika Malik"
+      },
+      {
+        "id": "959733fb-4796-4ee4-b8a5-2a65332e5ae6",
+        "display_name": "Gobika Balakrishnan"
+      },
+      {
+        "id": "c7a1d09e-ae88-4cfc-82c7-ea1243b8e4e3",
+        "display_name": "Hari Srinivasan"
+      },
+      {
+        "id": "39451579-4774-4c1a-8e0f-4c417cea38cf",
+        "display_name": "K Ridaa"
+      },
+      {
+        "id": "bdf05325-b4e0-4a9c-8181-e8bf1518bd46",
+        "display_name": "Mahak Agrawal"
+      },
+      {
+        "id": "076f60d9-39e2-4f3e-a30a-f11247c0dea0",
+        "display_name": "Nethra Narasimman"
+      },
+      {
+        "id": "8f21e348-b50a-448b-b481-0674a1a7a23f",
+        "display_name": "Nishant Kar"
+      },
+      {
+        "id": "bec72085-0a4e-45ca-8e42-cdc1e5f397ee",
+        "display_name": "Nishtha NA"
+      },
+      {
+        "id": "826b594b-a0f5-4377-b4bb-9affb9756b19",
+        "display_name": "Sharath A"
+      },
+      {
+        "id": "16c3124a-05ce-4cd1-ae81-d6c9929f5758",
+        "display_name": "Shreyasi Ray"
+      },
+      {
+        "id": "998b2a52-897d-46b5-87ae-d2d309915ffe",
+        "display_name": "Sumit Poonia"
+      },
+      {
+        "id": "e4f93b84-a280-492b-b53a-28cecfeee67e",
+        "display_name": "Thejashri Narayanan"
+      },
+      {
+        "id": "0b2f4b50-055d-4b03-9901-9b69e73a7720",
+        "display_name": "Yelidandla Ayesha"
       }
     ],
     "13b6eab2-1bc2-40c9-ac11-d9801cce26d2": [
