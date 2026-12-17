@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:00:01.027271+00:00",
+  "updated_at": "2026-12-17T00:10:06.299597+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -88,10 +88,6 @@
     {
       "id": "acc4c0c6-e5c7-4c3d-81e4-d54b290dc4d6",
       "text": "testing-project"
-    },
-    {
-      "id": "58bb7f2b-e905-46d9-b185-16a4d13cac78",
-      "text": "testing_ux"
     }
   ],
   "learners_by_program": {
@@ -1506,12 +1502,6 @@
       }
     ],
     "acc4c0c6-e5c7-4c3d-81e4-d54b290dc4d6": [
-      {
-        "id": "8b8ae238-2b56-4814-a83c-365f65e2f45d",
-        "display_name": "Riyanka Nath"
-      }
-    ],
-    "58bb7f2b-e905-46d9-b185-16a4d13cac78": [
       {
         "id": "8b8ae238-2b56-4814-a83c-365f65e2f45d",
         "display_name": "Riyanka Nath"
