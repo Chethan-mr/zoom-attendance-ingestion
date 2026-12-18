@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:34:50.052386+00:00",
+  "updated_at": "2026-12-18T05:36:33.429943+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -1584,6 +1584,16 @@
   },
   "recent_sessions": [
     {
+      "meeting_id": "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261218-0900",
+      "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Regional Sales Performance Analysis for GlobalMart",
+      "program_name": "alchemy-advanced-dbx-kolkata-2026",
+      "session_start": "2026-12-18T09:00:00+00:00",
+      "session_end": "2026-12-18T11:00:00+00:00",
+      "present_count": 17,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
       "meeting_id": "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261217-0900",
       "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Product Performance Analysis at GlobalMart using SQL",
       "program_name": "alchemy-advanced-dbx-kolkata-2026",
@@ -1674,22 +1684,22 @@
       "submitted_by": "chethan"
     },
     {
-      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260910-0900",
-      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-DLQ, Replay Strategy and Operational Readiness (Runbooks, SLAs)",
-      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
-      "session_start": "2026-09-10T09:00:00+00:00",
-      "session_end": "2026-09-10T11:00:00+00:00",
-      "present_count": 21,
-      "zoom_account_id": "chethan offline",
-      "submitted_by": "chethan"
-    },
-    {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260910-0900",
       "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-BigQuery + BigQuery Omni",
       "program_name": "alchemy-advanced-gcp-pune-2026",
       "session_start": "2026-09-10T09:00:00+00:00",
       "session_end": "2026-09-10T11:00:00+00:00",
       "present_count": 29,
+      "zoom_account_id": "chethan offline",
+      "submitted_by": "chethan"
+    },
+    {
+      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260910-0900",
+      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-DLQ, Replay Strategy and Operational Readiness (Runbooks, SLAs)",
+      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
+      "session_start": "2026-09-10T09:00:00+00:00",
+      "session_end": "2026-09-10T11:00:00+00:00",
+      "present_count": 21,
       "zoom_account_id": "chethan offline",
       "submitted_by": "chethan"
     },
@@ -1814,16 +1824,6 @@
       "submitted_by": "abhilipsha"
     },
     {
-      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260828-0900",
-      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Build vector database for retrieval",
-      "program_name": "alchemy-advanced-gcp-pune-2026",
-      "session_start": "2026-08-28T09:00:00+00:00",
-      "session_end": "2026-08-28T11:00:00+00:00",
-      "present_count": 30,
-      "zoom_account_id": "abhilipsha offline",
-      "submitted_by": "abhilipsha"
-    },
-    {
       "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260828-0900",
       "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-API Ingestion Mechanics (REST/HTTP) & Intro to GraphDB/Cypher Basics",
       "program_name": "alchemy-advanced-dbx-hyderabad-2026",
@@ -1832,6 +1832,16 @@
       "present_count": 20,
       "zoom_account_id": "abhilipsha offline",
       "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
+      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260828-0900",
+      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Build vector database for retrieval",
+      "program_name": "alchemy-advanced-gcp-pune-2026",
+      "session_start": "2026-08-28T09:00:00+00:00",
+      "session_end": "2026-08-28T11:00:00+00:00",
+      "present_count": 30,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha"
     },
     {
       "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260827-0900",
@@ -1874,22 +1884,22 @@
       "submitted_by": "abhilipsha@mentorskool.com"
     },
     {
-      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260821-1100",
-      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Explore Gemini Enterprise ecosystem",
-      "program_name": "alchemy-advanced-gcp-pune-2026",
-      "session_start": "2026-08-21T11:00:00+00:00",
-      "session_end": "2026-08-21T12:00:00+00:00",
-      "present_count": 30,
-      "zoom_account_id": "abhilipsha offline",
-      "submitted_by": "abhilipsha@mentorskool.com"
-    },
-    {
       "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260821-1100",
       "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Unlocking Seasonal Trends with Timestamps",
       "program_name": "alchemy-advanced-dbx-hyderabad-2026",
       "session_start": "2026-08-21T11:00:00+00:00",
       "session_end": "2026-08-21T12:00:00+00:00",
       "present_count": 19,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
+      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260821-1100",
+      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Explore Gemini Enterprise ecosystem",
+      "program_name": "alchemy-advanced-gcp-pune-2026",
+      "session_start": "2026-08-21T11:00:00+00:00",
+      "session_end": "2026-08-21T12:00:00+00:00",
+      "present_count": 30,
       "zoom_account_id": "abhilipsha offline",
       "submitted_by": "abhilipsha@mentorskool.com"
     },
@@ -1972,16 +1982,6 @@
       "present_count": 28,
       "zoom_account_id": "chethan offline",
       "submitted_by": "chethan@mentorskool.com"
-    },
-    {
-      "meeting_id": "MANUAL-77419489-6bb1-40f6-9ba5-1105f673e116-20260817-0900",
-      "meeting_topic": "alchemy-advanced-dbx-chennai-2026-ILT-17-08-2026",
-      "program_name": "alchemy-advanced-dbx-chennai-2026",
-      "session_start": "2026-08-17T09:00:00+00:00",
-      "session_end": "2026-08-17T11:00:00+00:00",
-      "present_count": 25,
-      "zoom_account_id": "offline session",
-      "submitted_by": null
     }
   ]
 }
