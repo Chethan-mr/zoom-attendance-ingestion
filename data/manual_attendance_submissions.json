@@ -166,5 +166,11 @@
     "submitted_at": "2026-12-18T05:35:33.839946+00:00",
     "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Regional Sales Performance Analysis for GlobalMart",
     "program_name": "alchemy-advanced-dbx-kolkata-2026"
+  },
+  "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261221-0900": {
+    "submitted_by": "abhilipsha@mentorskool.com",
+    "submitted_at": "2026-12-21T05:52:12.701740+00:00",
+    "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-PIVOT turns row values into columns for cross-tab reporting; UNPIVOT reverses that, columns back into rows",
+    "program_name": "alchemy-advanced-dbx-kolkata-2026"
   }
 }

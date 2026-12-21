@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:11:41.341393+00:00",
+  "updated_at": "2026-12-21T05:53:25.072045+00:00",
   "programs": [
     {
       "id": "1d489083-3a91-4dcd-8a94-9bd1f066ea94",
@@ -1584,6 +1584,16 @@
   },
   "recent_sessions": [
     {
+      "meeting_id": "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261221-0900",
+      "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-PIVOT turns row values into columns for cross-tab reporting; UNPIVOT reverses that, columns back into rows",
+      "program_name": "alchemy-advanced-dbx-kolkata-2026",
+      "session_start": "2026-12-21T09:00:00+00:00",
+      "session_end": "2026-12-21T11:00:00+00:00",
+      "present_count": 17,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
       "meeting_id": "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261218-0900",
       "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Regional Sales Performance Analysis for GlobalMart",
       "program_name": "alchemy-advanced-dbx-kolkata-2026",
@@ -1664,16 +1674,6 @@
       "submitted_by": "abhilipsha@mentorskool.com"
     },
     {
-      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260911-0900",
-      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-BigLake",
-      "program_name": "alchemy-advanced-gcp-pune-2026",
-      "session_start": "2026-09-11T09:00:00+00:00",
-      "session_end": "2026-09-11T11:00:00+00:00",
-      "present_count": 29,
-      "zoom_account_id": "chethan offline",
-      "submitted_by": "chethan@mentorskool.com"
-    },
-    {
       "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260911-0900",
       "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Introduction to Genie and Semantic Layer",
       "program_name": "alchemy-advanced-dbx-hyderabad-2026",
@@ -1682,6 +1682,16 @@
       "present_count": 20,
       "zoom_account_id": "chethan offline",
       "submitted_by": "chethan"
+    },
+    {
+      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260911-0900",
+      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-BigLake",
+      "program_name": "alchemy-advanced-gcp-pune-2026",
+      "session_start": "2026-09-11T09:00:00+00:00",
+      "session_end": "2026-09-11T11:00:00+00:00",
+      "present_count": 29,
+      "zoom_account_id": "chethan offline",
+      "submitted_by": "chethan@mentorskool.com"
     },
     {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260910-0900",
@@ -1704,22 +1714,22 @@
       "submitted_by": "chethan"
     },
     {
-      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260909-0900",
-      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Introduction to Orchestration - Need, DAG Concepts and Workflow Design",
-      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
-      "session_start": "2026-09-09T09:00:00+00:00",
-      "session_end": "2026-09-09T11:00:00+00:00",
-      "present_count": 21,
-      "zoom_account_id": "chethan offline",
-      "submitted_by": "chethan"
-    },
-    {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260909-0900",
       "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Monitoring & Logging",
       "program_name": "alchemy-advanced-gcp-pune-2026",
       "session_start": "2026-09-09T09:00:00+00:00",
       "session_end": "2026-09-09T11:00:00+00:00",
       "present_count": 30,
+      "zoom_account_id": "chethan offline",
+      "submitted_by": "chethan"
+    },
+    {
+      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260909-0900",
+      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Introduction to Orchestration - Need, DAG Concepts and Workflow Design",
+      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
+      "session_start": "2026-09-09T09:00:00+00:00",
+      "session_end": "2026-09-09T11:00:00+00:00",
+      "present_count": 21,
       "zoom_account_id": "chethan offline",
       "submitted_by": "chethan"
     },
@@ -1744,22 +1754,22 @@
       "submitted_by": "chethan@mentorskool.com"
     },
     {
-      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260907-0900",
-      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Need for incremental loading",
-      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
-      "session_start": "2026-09-07T09:00:00+00:00",
-      "session_end": "2026-09-07T11:00:00+00:00",
-      "present_count": 21,
-      "zoom_account_id": "abhilipsha offline",
-      "submitted_by": "abhilipsha@mentorskool.com"
-    },
-    {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260907-0900",
       "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Exploring Services on Google Platform",
       "program_name": "alchemy-advanced-gcp-pune-2026",
       "session_start": "2026-09-07T09:00:00+00:00",
       "session_end": "2026-09-07T11:00:00+00:00",
       "present_count": 30,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
+      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260907-0900",
+      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Need for incremental loading",
+      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
+      "session_start": "2026-09-07T09:00:00+00:00",
+      "session_end": "2026-09-07T11:00:00+00:00",
+      "present_count": 21,
       "zoom_account_id": "abhilipsha offline",
       "submitted_by": "abhilipsha@mentorskool.com"
     },
@@ -1824,16 +1834,6 @@
       "submitted_by": "abhilipsha"
     },
     {
-      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260828-0900",
-      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-API Ingestion Mechanics (REST/HTTP) & Intro to GraphDB/Cypher Basics",
-      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
-      "session_start": "2026-08-28T09:00:00+00:00",
-      "session_end": "2026-08-28T11:00:00+00:00",
-      "present_count": 20,
-      "zoom_account_id": "abhilipsha offline",
-      "submitted_by": "abhilipsha@mentorskool.com"
-    },
-    {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260828-0900",
       "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Build vector database for retrieval",
       "program_name": "alchemy-advanced-gcp-pune-2026",
@@ -1842,6 +1842,16 @@
       "present_count": 30,
       "zoom_account_id": "abhilipsha offline",
       "submitted_by": "abhilipsha"
+    },
+    {
+      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260828-0900",
+      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-API Ingestion Mechanics (REST/HTTP) & Intro to GraphDB/Cypher Basics",
+      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
+      "session_start": "2026-08-28T09:00:00+00:00",
+      "session_end": "2026-08-28T11:00:00+00:00",
+      "present_count": 20,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
     },
     {
       "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260827-0900",
@@ -1884,22 +1894,22 @@
       "submitted_by": "abhilipsha@mentorskool.com"
     },
     {
-      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260821-1100",
-      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Unlocking Seasonal Trends with Timestamps",
-      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
-      "session_start": "2026-08-21T11:00:00+00:00",
-      "session_end": "2026-08-21T12:00:00+00:00",
-      "present_count": 19,
-      "zoom_account_id": "abhilipsha offline",
-      "submitted_by": "abhilipsha@mentorskool.com"
-    },
-    {
       "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260821-1100",
       "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Explore Gemini Enterprise ecosystem",
       "program_name": "alchemy-advanced-gcp-pune-2026",
       "session_start": "2026-08-21T11:00:00+00:00",
       "session_end": "2026-08-21T12:00:00+00:00",
       "present_count": 30,
+      "zoom_account_id": "abhilipsha offline",
+      "submitted_by": "abhilipsha@mentorskool.com"
+    },
+    {
+      "meeting_id": "MANUAL-1d489083-3a91-4dcd-8a94-9bd1f066ea94-20260821-1100",
+      "meeting_topic": "alchemy-advanced-dbx-hyderabad-2026-ILT-Unlocking Seasonal Trends with Timestamps",
+      "program_name": "alchemy-advanced-dbx-hyderabad-2026",
+      "session_start": "2026-08-21T11:00:00+00:00",
+      "session_end": "2026-08-21T12:00:00+00:00",
+      "present_count": 19,
       "zoom_account_id": "abhilipsha offline",
       "submitted_by": "abhilipsha@mentorskool.com"
     },
@@ -1970,16 +1980,6 @@
       "session_start": "2026-08-17T09:00:00+00:00",
       "session_end": "2026-08-17T11:00:00+00:00",
       "present_count": 21,
-      "zoom_account_id": "chethan offline",
-      "submitted_by": "chethan@mentorskool.com"
-    },
-    {
-      "meeting_id": "MANUAL-25cf4ada-8ad7-4f8f-9a66-b3d1eaddb9c9-20260817-0900",
-      "meeting_topic": "alchemy-advanced-gcp-pune-2026-ILT-Enterprise Data Warehouse to BigQuery Job Orchestration",
-      "program_name": "alchemy-advanced-gcp-pune-2026",
-      "session_start": "2026-08-17T09:00:00+00:00",
-      "session_end": "2026-08-17T11:00:00+00:00",
-      "present_count": 28,
       "zoom_account_id": "chethan offline",
       "submitted_by": "chethan@mentorskool.com"
     }
