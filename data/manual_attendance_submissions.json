@@ -178,5 +178,11 @@
     "submitted_at": "2026-12-22T04:49:01.393499+00:00",
     "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-ROLLUP: hierarchical subtotals (city -> state -> total)",
     "program_name": "alchemy-advanced-dbx-kolkata-2026"
+  },
+  "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261223-0900": {
+    "submitted_by": "abhilipsha@mentorskool.com",
+    "submitted_at": "2026-12-23T06:23:07.627608+00:00",
+    "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Core Python data structures (lists, dicts, tuples) and control flow as used in data-processing scripts",
+    "program_name": "alchemy-advanced-dbx-kolkata-2026"
   }
 }
