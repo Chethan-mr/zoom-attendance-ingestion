@@ -184,5 +184,11 @@
     "submitted_at": "2026-12-23T06:23:07.627608+00:00",
     "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Core Python data structures (lists, dicts, tuples) and control flow as used in data-processing scripts",
     "program_name": "alchemy-advanced-dbx-kolkata-2026"
+  },
+  "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261224-0900": {
+    "submitted_by": "abhilipsha@mentorskool.com",
+    "submitted_at": "2026-12-24T10:51:19.997852+00:00",
+    "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Consolidates the week's SQL foundations",
+    "program_name": "alchemy-advanced-dbx-kolkata-2026"
   }
 }
