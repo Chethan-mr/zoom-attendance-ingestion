@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:53:40.977451+00:00",
+  "updated_at": "2026-12-26T00:04:59.175241+00:00",
   "programs": [
     {
       "id": "a3afaa35-6e8f-423c-b9ee-639b280b9d4d",
@@ -40,10 +40,6 @@
     {
       "id": "5a9d5edd-a0a6-4fe4-bbab-4c4f03559e53",
       "text": "project-access-request"
-    },
-    {
-      "id": "c23eeeb9-94f7-4e63-b514-996d671be414",
-      "text": "project-solving"
     },
     {
       "id": "f8dd580d-129a-4759-8dd4-5a33d3f1beff",
@@ -709,12 +705,6 @@
       {
         "id": "8b8ae238-2b56-4814-a83c-365f65e2f45d",
         "display_name": "Riyanka Nath"
-      }
-    ],
-    "c23eeeb9-94f7-4e63-b514-996d671be414": [
-      {
-        "id": "39333394-7e95-47de-9b9f-61c8721060ed",
-        "display_name": "Amit Choudhary"
       }
     ],
     "f8dd580d-129a-4759-8dd4-5a33d3f1beff": [
