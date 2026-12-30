@@ -202,5 +202,11 @@
     "submitted_at": "2026-12-29T05:05:19.036675+00:00",
     "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Sprint Defense:1",
     "program_name": "alchemy-advanced-dbx-kolkata-2026"
+  },
+  "MANUAL-a3afaa35-6e8f-423c-b9ee-639b280b9d4d-20261230-0900": {
+    "submitted_by": "abhilipsha@mentorskool.com",
+    "submitted_at": "2026-12-30T05:05:38.924004+00:00",
+    "meeting_topic": "alchemy-advanced-dbx-kolkata-2026-ILT-Lakehouse architecture",
+    "program_name": "alchemy-advanced-dbx-kolkata-2026"
   }
 }
